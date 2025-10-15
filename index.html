@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/style.css">
     <title>ATV excursions Sysoeva</title>
-    <body> 
-        <header class="header">
+
+<body>
+    <header class="header">
         <div class="container container__header">
             <a href="index.html" class="logo">
                 <img src="images/logo.png" alt="Логотип CF Moto">
@@ -29,15 +31,21 @@
             </div>
             <button class="burger_menu">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M19.2188 9.21875H0.78125C0.349766 9.21875 0 9.56852 0 10C0 10.4315 0.349766 10.7812 0.78125 10.7812H19.2188C19.6502 10.7812 20 10.4315 20 10C20 9.56852 19.6502 9.21875 19.2188 9.21875Z" fill="white"/>
-                    <path d="M19.2188 2.96875H0.78125C0.349766 2.96875 0 3.31852 0 3.75C0 4.18148 0.349766 4.53125 0.78125 4.53125H19.2188C19.6502 4.53125 20 4.18148 20 3.75C20 3.31852 19.6502 2.96875 19.2188 2.96875Z" fill="white"/>
-                    <path d="M19.2188 15.4688H0.78125C0.349766 15.4688 0 15.8185 0 16.25C0 16.6815 0.349766 17.0312 0.78125 17.0312H19.2188C19.6502 17.0312 20 16.6815 20 16.25C20 15.8185 19.6502 15.4688 19.2188 15.4688Z" fill="white"/>
+                    <path
+                        d="M19.2188 9.21875H0.78125C0.349766 9.21875 0 9.56852 0 10C0 10.4315 0.349766 10.7812 0.78125 10.7812H19.2188C19.6502 10.7812 20 10.4315 20 10C20 9.56852 19.6502 9.21875 19.2188 9.21875Z"
+                        fill="white" />
+                    <path
+                        d="M19.2188 2.96875H0.78125C0.349766 2.96875 0 3.31852 0 3.75C0 4.18148 0.349766 4.53125 0.78125 4.53125H19.2188C19.6502 4.53125 20 4.18148 20 3.75C20 3.31852 19.6502 2.96875 19.2188 2.96875Z"
+                        fill="white" />
+                    <path
+                        d="M19.2188 15.4688H0.78125C0.349766 15.4688 0 15.8185 0 16.25C0 16.6815 0.349766 17.0312 0.78125 17.0312H19.2188C19.6502 17.0312 20 16.6815 20 16.25C20 15.8185 19.6502 15.4688 19.2188 15.4688Z"
+                        fill="white" />
                 </svg>
             </button>
         </div>
     </header>
-        <main>
-            <section class="intro">
+    <main>
+        <section class="intro">
             <div class="container">
                 <h1 class="intro_white">
                     Экскурсии на квадроциклах в Геленджике
@@ -51,14 +59,431 @@
                     </span>
                     <picture></picture>
                 </a>
+            </div>
+        </section>
+
+        <section class="bennefits">
+            <div class="container">
+                <ul class="advantages">
+                    <li class="advantage-one">
+                        <img src="images/icon-1.svg" alt="Увлекательные экскурсии" class="advantage-icon">
+                        <h3 class="advantage-heading">
+                            Увлекательные экскурсии
+                        </h3>
+                        <p class="advantage-text">
+                            Маршруты от лесных дорожек до полного бездорожья!
+                        </p>
+                    </li>
+                    
+                    <li class="advantage-one">
+                        <img src="images/icon-2.svg" alt="Надежная техника" class="advantage-icon">
+                        <h3 class="advantage-heading">
+                            Надежная техника
+                        </h3>
+                        <p class="advantage-text">
+                            18 квадрациклов всех японских брендов
+                        </p>
+                    </li>
+                    <li class="advantage-one">
+                        <img src="images/icon-3.svg" alt="Экипировка бесплатно" class="advantage-icon">
+                        <h3 class="advantage-heading">
+                            Экипировка бесплатно
+                        </h3>
+                        <p class="advantage-text">
+                            Необходимая экипировка выдается бесплатно
+                        </p>
+                    </li>
+                    <li class="advantage-one">
+                        <img src="images/icon-4.svg" alt="Опытные инструктора" class="advantage-icon">
+                        <h3 class="advantage-heading">
+                            Опытные инструктора
+                        </h3>
+                        <p class="advantage-text">
+                            Обеспечат полную безопасность вашего отдыха
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="tracks" id="routes">
+            <div class="container container__price">
+                <h2>
+                    Наши маршруты
+                </h2>
+                <ul>
+                    <li class="price-card">
+                        <div class="price-info">
+                            <h3>БАЗОВЫЙ</h3>
+                            <h4>от 4000 ₽</h4>
+                            <ul class="price-details">
+                                <li class="price-detail price-detail__time">
+                                    <img src="images/time.svg" alt="Время" width="13" height="13"> 
+                                    <p>Время в пути: <span>1,5 - 2 часа</span></p>
+                                </li>
+                                <li class="price-detail price-detail__distance">
+                                    <img src="images/geo.svg" alt="Расстояние" width="17" height="17">
+                                    <p>Расстояние: <span>20 - 25 км</span></p>
+                                </li>
+                                <li class="price-detail price-detail__rang">
+                                    <img src="images/star.svg" alt="Сложность" width="17" height="17">
+                                    <p>Сложность: <span>5***</span></p>
+                                </li>
+                            </ul>
+                            <h5>МАРШРУТ</h5>
+                                <ul class="price-route">
+                                    <li>Смотровая</li>
+                                    <li>Родник</li>
+                                    <li>Камень Джигита</li>
+                                    <li>Адербиевка</li>
+                                    <li>Гора Нексис</li>
+                                    <li>Грозовые Ворота</li>
+                                    <li>Шашлыки</li>
+                                    <li>Цыгельский водопад (чаша любви)</li>
+                                    <li>Форсаж</li>
+                                </ul>
+                            <div class="price-btns">
+                                <a href="" class="btn">Подробнее</a>
+                                <a href="" class="btn_blue">Забронировать</a>
+                            </div>
+                        </div>
+                        <ul class="price-photos">
+                            <li>
+                                <img src="images/car1.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="price-card">
+                        <div class="price-info">
+                            <h3>РАСШИРЕННЫЙ</h3>
+                            <h4>от 16000 ₽</h4>
+                            <ul class="price-details">
+                                <li class="price-detail price-detail__time">
+                                    <img src="images/time.svg" alt="Время" width="13" height="13"> 
+                                    <p>Время в пути: <span>6 - 8 часов</span></p>
+                                </li>
+                                <li class="price-detail price-detail__distance">
+                                    <img src="images/geo.svg" alt="Расстояние" width="17" height="17">
+                                    <p>Расстояние: <span>60 - 70 км</span></p>
+                                </li>
+                                <li class="price-detail price-detail__rang">
+                                    <img src="images/star.svg" alt="Сложность" width="17" height="17">
+                                    <p>Сложность: <span>5***</span></p>
+                                </li>
+                            </ul>
+                            <h5>МАРШРУТ</h5>
+                            <ul class="price-route">
+                                <li>Смотровая</li>
+                                <li>Родник</li>
+                                <li>Камень Джигита</li>
+                                <li>Адербиевка</li>
+                                <li>Гора Нексис</li>
+                                <li>Грозовые Ворота</li>
+                                <li>Шашлыки</li>
+                                <li>Цыгельский водопад (чаша любви)</li>
+                                <li>Форсаж</li>
+                            </ul>
+                            <div class="price-btns">
+                                <a href="" class="btn">Подробнее</a>
+                                <a href="" class="btn_blue">Забронировать</a>
+                            </div>
+                        </div>
+                        <ul class="price-photos">
+                            <li>
+                                <img src="images/car1.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="price-card">
+                        <div class="price-info">
+                            <h3>EXPERIENCE</h3>
+                            <h4>от 7000 ₽</h4>
+                        <ul class="price-details">
+                            <li class="price-detail price-detail__time">
+                                <img src="images/time.svg" alt="Время" width="13" height="13"> 
+                                <p>Время в пути: <span>4 часа</span></p>
+                            </li>
+                            <li class="price-detail price-detail__distance">
+                                <img src="images/geo.svg" alt="Расстояние" width="17" height="17">
+                                <p>Расстояние: <span>40 - 50 км</span></p>
+                            </li>
+                            <li class="price-detail price-detail__rang">
+                                <img src="images/star.svg" alt="Сложность" width="17" height="17">
+                                <p>Сложность: <span>5***</span></p>
+                            </li>
+                        </ul>
+                        <h5>МАРШРУТ</h5>
+                            <ul class="price-route">
+                                <li>Форсаж</li>
+                                <li>Голубая бухта</li>
+                                <li>Заброшенная Тур База</li>
+                                <li>Сухогруз Рио</li>
+                                <li>Форсаж</li>
+                            </ul>
+                            <div class="price-btns">
+                                <a href="" class="btn">Подробнее</a>
+                                <a href="" class="btn_blue">Забронировать</a>
+                            </div>
+                        </div>
+                        <ul class="price-photos">
+                            <li>
+                                <img src="images/car1.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                                <img src="images/car3.png" alt="Машина">
+                            </li>    
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="test">
+            <div class="container">
+                <h2>
+                    Затрудняетесь выбрать маршрут?
+                </h2>
+                <p>
+                    Пройдите тест и мы поможем вам подобрать оптимальную под вас экскурсию
+                </p>
+                <a href="" class="btn_white">Начать тест</a>
+            </div>
+        </section>
+
+        <section class="team">
+            <div class="container">
+                <h2>
+                    Наша команда
+                </h2>
+                <ul class="team-heros">
+                    <li>
+                        <img src="images/hero1.png" alt="Женщина">
+                        <h3 >
+                            Юлиана
+                        </h3>
+                        <p>
+                            руководитель
+                        </p>
+                    </li>
+                    <li>
+                        <img src="images/hero2.png" alt="Мужчина">
+                        <h3 >
+                            Максим
+                        </h3>
+                        <p>
+                            старший инструктор
+                        </p>
+                    </li>
+                    <li>
+                        <img src="images/hero3.png" alt="Женщина">
+                        <h3>
+                            Кристина
+                        </h3>
+                        <p>
+                            администратор
+                        </p>
+                    </li>
+                    <li>
+                        <img src="images/hero4.png" alt="Мужчина">
+                        <h3 >
+                            Юрий
+                        </h3>
+                        <p>
+                            старший механик
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="conditions">
+            <div class="container">
+                <h2>
+                    Условия предоставления услуг
+                </h2>
+                <ul>
+                    <li>При прокате или аренде строго соблюдать правила техники безопасности и все требования инструктора!</li>
+                    <li>К управлению <b>НЕ ДОПУСКАЮТСЯ</b> лица младше 16 лет и лица в алкогольном опьянении!</li>
+                    <li>Распивать спиртные напитки во время проката, аренды <b>ЗАПРЕЩЕНО!</b> (После? На ваше усмотрение)</li>
+                    <li>Управление осуществляйте в меру своих сил и возможностей. Не переоценивайте себя! Это опасно!!!</li>
+                    <li>Перед каждым катанием опытный инструктор научит Вас основам управления и будет сопровождать на протяжении всего маршрута.</li>
+                    <li>При прокате или аренде строго соблюдать правила техники безопасности и все требования инструктора!</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="offer">
+            <div class="container">
+                <h2 class ="offer_title">
+                    Спецпредложения
+                </h2>
+                <ul>
+                    <li>
+                        <img src="images/offer1.png" alt="Скидка 10%">
+                        <article>
+                            <h3 class="BlueTextColor">
+                                <span>Скидка 10%</span> на День Рождения
+                            </h3>
+                            <p>
+                                в честь Дня Рождения - дарим имениннику скидку 10%
+                            </p>
+                        </article>
+                    </li>
+                    <li>
+                        <img src="images/offer2.png" alt="Скидка 10%">
+                        <article>
+                            <h3 class="BlueTextColor">
+                                <span>Скидка 10%</span>
+                            </h3>
+                            <p>
+                                клиентам Ex-Kuban на услуги Загородного клуба Ягода Малина
+                            </p>
+                            <a href="" class="btn">Подробнее</a>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+
+        </section>
+        
+        <section class="gift">
+            <div class="container">
+                <h2>
+                    Подарочный сертификат
+                </h2>
+                <p class="gift_descr">
+                    Хотите сделать оригинальный подарок? Подарите незабываемые эмоции - лучший подарок!
+                </p>
+                <div class="gift-info">
+                    <article>
+                        <p>
+                            Хотите удивить своих близких оригинальным подарком? Подарочный сертификат на экскурсию на квадроциклах станет не просто интересным подарком, но и реальной возможностью приблизить Ваших друзей и близких к новому увлечению.
+                        </p>
+                        <a href="" class="btn">Подберем сертификат для вас</a>
+                    </article>
+                    <img src="images/sert.png" alt="сертификат">
+                </div>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2 class="faq_title">
+                    Вопросы-ответы
+                </h2>
+                <div class="faq-inner">
+                    <ul>
+                        <li class="active">
+                            <h3>
+                                Актуальный вопрос?
+                            </h3>
+                            <p>
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                            </p>
+                        </li>
+                        <li>
+                            <h3>
+                                Актуальный вопрос?
+                            </h3>
+                        </li>
+                        <li>
+                            <h3>
+                                Актуальный вопрос?
+                            </h3>
+                        </li>
+                        <li>
+                            <h3>
+                                Актуальный вопрос?
+                            </h3>
+                        </li>
+                    </ul>
+                    <div class="faq-question">
+                        <img src="images/gridicons_chat.svg" alt="Есть вопросы?">
+                        <h3>
+                            Есть вопросы?
+                        </h3>
+                        <p>
+                            Не стесняйтесь обращаться к нам, если у вас есть какие-либо вопросы, предложения или идеи для сотрудничества
+                        </p>
+                        <a href="" class="btn_blue" id="question_btn">
+                            Задать вопрос
+                        </a>
+                    </div>
+                </div>
                 
             </div>
         </section>
 
-            </section>    
-        </main>
-        <footer></footer>
-     </body>
+<section class="contacts" id="contacts">
+            <div class="contacts-info">
+                <h2>
+                    Контакты
+                </h2>
+                <div class="map map_mob">
+                    <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A91cd7c54a5cc916d38c80605e69cb6d4fb0799b86279aab54d7385d714ac4278&amp;width=360&amp;height=240&amp;lang=ru_RU&amp;scroll=true" class="map"></script>
+                </div>
+                <ul class="contacts_all">
+                    <li>
+                        <img src="images/footer_address.svg" alt="Город иконка">
+                        <span>Город Геленджик</span>
+                    </li>
+                    
+                    <li>
+                        <img src="images/footer_tel.svg" alt="телефон иконка">
+                        <a href="tel:+79284280062">+7-928-428-00-62</a>
+                    </li>
+                    <li>
+                        <img src="images/footer_address.svg" alt="адрес иконка">
+                        <a href="mailto:experience@groupgrand.ru">experience@groupgrand.ru</a>
+                    </li>
+                    <li>
+                        <img src="images/footer_time.svg" alt="часы">
+                        <span>
+                            Пн - Пт: 9:00 - 18:00 Сб: 9:00 - 17:00 Вс - выходной
+                        </span>
+                    </li>
+                </ul>
+
+                <div class="contacts-textus">
+                    <h3>
+                        Написать нам:
+                    </h3>
+                    <a href=""><img src="images/whatsap.svg" alt="whatsap"></a>
+                    <a href=""><img src="images/instagram.svg" alt="instagram"></a>
+                </div>
+               
+            </div>
+            <div class="map">
+            <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A91cd7c54a5cc916d38c80605e69cb6d4fb0799b86279aab54d7385d714ac4278&amp;width=707&amp;height=480&amp;lang=ru_RU&amp;scroll=true"
+            ></script>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container container__footer">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Лого CFMOTO">
+                </a>
+                <ul>
+                    <li><a href="#">МАРШРУТЫ</a></li>
+                    <li><a href="#">ГАЛЕРЕЯ</a></li>
+                    <li><a href="#">ВОПРОС-ОТВЕТ</a></li>
+                    <li><a href="#">КОНТАКТЫ</a></li>
+                    <li><a href="#">УСЛОВИЯ</a></li>
+                    <li><a href="#">СПЕЦПРЕДЛОЖЕНИЯ</a></li>
+                </ul>
+            </nav>
+            <p>© CFMOTO Experience Kuban. Внедорожный полигон CFMOTO и прокат квадроциклов в Геленджике</p>
+        </div>
+    </footer>
+</body>
 
 </head>
+
 </html>
